@@ -2,7 +2,7 @@
 
 
 a = Analysis(
-    ['main.py'],
+    ['D:\\Operating System\\Process Scheduling Simulator\\OS-Project\\main.py'],
     pathex=[],
     binaries=[],
     datas=[],
@@ -35,4 +35,5 @@ exe = EXE(
     target_arch=None,
     codesign_identity=None,
     entitlements_file=None,
+    icon=['D:\\Operating System\\icon.ico'],
 )
